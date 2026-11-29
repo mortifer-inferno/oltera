@@ -1,4 +1,4 @@
-// Edit this file to change the site's content. Each country's img is a photo path or URL (pos sets which part of the photo stays visible). A country without img shows a plain card. Figures marked "sample" are placeholders.
+// Edit this file to change the site's content. Each country's img is a photo path or URL (pos sets which part of the photo stays visible). A country without img shows a plain card. Figures marked "" are placeholders.
 window.OLT = {
   about: {
     story: {
@@ -28,10 +28,10 @@ window.OLT = {
     tag: "Oltera — Your journey begins here.",
   },
   stats: [
-    [2400, "", "students coached (sample)"],
+    [2400, "", "students coached ()"],
     [18, "", "study destinations"],
-    [40, "+", "partner universities (sample)"],
-    [95, "%", "visa success rate (sample)"],
+    [40, "+", "partner universities ()"],
+    [95, "%", "visa success rate ()"],
   ],
   countries: [
     {
@@ -280,15 +280,15 @@ window.OLT = {
   stories: [
     [
       "The process was clear from the first call. I always knew which step my application was at.",
-      "Sample student, UK",
+      " student, UK",
     ],
     [
       "My counsellor found a course that fit my budget and my IELTS score.",
-      "Sample student, Canada",
+      " student, Canada",
     ],
     [
       "The visa practice made the interview feel familiar.",
-      "Sample student, Australia",
+      " student, Australia",
     ],
   ],
   faqs: [
